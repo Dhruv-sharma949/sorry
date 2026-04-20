@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For You ❤️</title>
+
+<style>
+
+body{
+background: linear-gradient(135deg,#ffd6e7,#ffeef5);
+font-family: Arial, sans-serif;
+text-align:center;
+padding-top:80px;
+overflow:hidden;
+}
+
+h1{
+font-size:40px;
+color:#ff2e63;
+}
+
+p{
+font-size:20px;
+width:60%;
+margin:auto;
+line-height:1.6;
+}
+
+button{
+padding:12px 25px;
+font-size:18px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+margin:20px;
+}
+
+#run{
+background:#ff4d6d;
+color:white;
+position:absolute;
+}
+
+#forgive{
+background:#28a745;
+color:white;
+}
+
+#final{
+margin-top:40px;
+font-size:22px;
+color:#333;
+display:none;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>I’m Sorry 🥺</h1>
+
+<p>
+You are honestly one of the strongest and most beautiful people I know.  
+Even when you're in pain, you still handle everything with so much strength.  
+
+And the dumb guy who should take care of you the most… forgot something important.  
+I’m really sorry for that.  
+
+You deserve care, attention, and someone who remembers these things for you.  
+I promise I will try to be better for you. ❤️
+</p>
+
+<br>
+
+<button id="run">Still Angry? 😡</button>
+
+<button id="forgive" onclick="forgive()">Will Forgive You Soon 🤍</button>
+
+<div id="final">
+Maybe I made a mistake… but one thing I never forget is how important you are to me.  
+And I’ll keep trying until I see your smile again. 😊
+</div>
+
+<script>
+
+var btn = document.getElementById("run");
+
+btn.addEventListener("mouseover", function(){
+
+var x = Math.random() * window.innerWidth;
+var y = Math.random() * window.innerHeight;
+
+btn.style.left = x + "px";
+btn.style.top = y + "px";
+
+});
+
+function forgive(){
+document.getElementById("final").style.display="block";
+}
+
+</script>
+
+</body>
+</html>
